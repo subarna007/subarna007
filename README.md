@@ -6,7 +6,7 @@ I test whether medical AI models really use the image, and I build AI for low-re
 
 I'm looking for a funded PhD position starting September 2027.
 
-**Recent preprints (2026)**
+**Research projects**
 
 - Can a voice assistant triage health problems safely in Nepali? · [code](https://github.com/subarna007/nepali-voice-triage) · [paper](https://github.com/subarna007/nepali-voice-triage/blob/main/paper/Dahal_2026_nepali_voice_triage.pdf) · [demo](https://subarnadahal007.com.np/projects/nepali-voice-triage/)
 - Text in the frame: typographic prompt injection against open dermatology vision-language models · [code](https://github.com/subarna007/derm-vlm-prompt-injection) · [paper](https://github.com/subarna007/derm-vlm-prompt-injection/blob/main/paper/Dahal_2026_derm_vlm_prompt_injection.pdf) · [demo](https://subarnadahal007.com.np/projects/text-in-frame/)
